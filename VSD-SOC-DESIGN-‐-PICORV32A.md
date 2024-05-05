@@ -7,3 +7,7 @@
 * PDK kit
 ## Simplified RTL to GDSII flow
 ![image](https://github.com/Christi1992/Physical_design/assets/168098124/3aae3771-1ca1-4478-b680-05e4bd1b58ee)
+# Synthesis: 
+The process converting RTL to Synthesized gate level netlist. The inputs of Synthesis are RTL files, libraries, SDC constraints. Output is the netlist which has the gate level interconnections. Now we are going to do synthesis for PICORV32A design. 
+We have to do data preparation for PICORV32A. The corresponding screenshot is shared below.
+![design setup ](https://github.com/Christi1992/Physical_design/assets/168098124/7773004f-c794-44db-9d52-3b4f22f8665d)
